@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Список фильмов</title>
+</head>
+<body>
+    <h1>Все фильмы</h1>
+    <ul>
+        {% for movie in movies %}
+            <li>
+                <strong>{{ movie.title }}</strong> ({{ movie.year }}) 
+                — Рейтинг: {{ movie.rating }}
+                <p>{{ movie.description }}</p>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
